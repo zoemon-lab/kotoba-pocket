@@ -1,0 +1,27 @@
+{
+  "name": "コトバノポケット｜声かけ・ほめ方・注意の言葉集",
+  "short_name": "コトバノポケット",
+  "description": "「よくできたね」のほかに、どう言う？ ほめる・はげます・注意する・話を聞く・場を切りかえる・保護者に伝える、の言葉を場面ごとに集めました。つい言ってしまう言い方の言いかえ、今日の1つ、自分の言葉の追加、使ってみた記録、ラミネートして持てるカ",
+  "id": "/kotoba-pocket/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#e11d48",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
